@@ -1143,6 +1143,7 @@ Official MongoDB Agent Skills for agentic workflows — connection management, s
 - **[ShunsukeHayashi/agent-skill-bus](https://github.com/ShunsukeHayashi/agent-skill-bus)** - Self-improving task orchestration for AI agent systems
 - **[mcollina/skills](https://github.com/mcollina/skills/tree/main/skills)** - 11 skills by Matteo Collina: Node.js, Fastify, TypeScript, OAuth, Git/GitHub, ESLint neostandard, documentation (Diataxis), Node.js core internals, skill optimizer, and more
 - **[Lum1104/understand-anything](https://github.com/Lum1104/Understand-Anything)** - Interactive codebase knowledge graphs via multi-agent LLM analysis
+- **[dodopayments/dodo-agent-plugin](https://github.com/dodopayments/dodo-agent-plugin)** - Payments, subscriptions, webhooks, billing, license keys integration skills
 
 </details>
 
